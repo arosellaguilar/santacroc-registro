@@ -3,7 +3,7 @@
 
 // Se guarda en cada lead junto con la fecha de consentimiento.
 // Cada vez que cambie el texto legal de privacidad, cambiar esta versión.
-export const VERSION_LEGAL = 'v8-2026-11'
+export const VERSION_LEGAL = 'v9-2026-12'
 
 export const IDIOMAS = ['ca', 'es', 'en']
 
@@ -200,8 +200,8 @@ export const TEXTOS_CONSERVAR = {
     boton: 'Sí, conserveu les meves dades',
     enviando: 'Un moment…',
     hecho: (m) => `Fet. Conservarem les teves dades ${m} mesos més.`,
-    invalido: "Aquest enllaç no és vàlid o les teves dades ja s'han eliminat. Si tens dubtes, escriu-nos a hola@santacroc.com.",
-    error: "No s'ha pogut fer. Torna-ho a provar o escriu-nos a hola@santacroc.com.",
+    invalido: "Aquest enllaç no és vàlid o les teves dades ja s'han eliminat. Si tens dubtes, escriu-nos a rgpd@santacroc.com.",
+    error: "No s'ha pogut fer. Torna-ho a provar o escriu-nos a rgpd@santacroc.com.",
   },
   es: {
     titulo: '¿Quieres que conservemos tus datos de contacto?',
@@ -209,8 +209,8 @@ export const TEXTOS_CONSERVAR = {
     boton: 'Sí, conservad mis datos',
     enviando: 'Un momento…',
     hecho: (m) => `Hecho. Conservaremos tus datos ${m} meses más.`,
-    invalido: 'Este enlace no es válido o tus datos ya se han eliminado. Si tienes dudas, escríbenos a hola@santacroc.com.',
-    error: 'No se ha podido hacer. Vuelve a intentarlo o escríbenos a hola@santacroc.com.',
+    invalido: 'Este enlace no es válido o tus datos ya se han eliminado. Si tienes dudas, escríbenos a rgpd@santacroc.com.',
+    error: 'No se ha podido hacer. Vuelve a intentarlo o escríbenos a rgpd@santacroc.com.',
   },
   en: {
     titulo: 'Do you want us to keep your contact details?',
@@ -218,8 +218,8 @@ export const TEXTOS_CONSERVAR = {
     boton: 'Yes, keep my details',
     enviando: 'One moment…',
     hecho: (m) => `Done. We'll keep your details for ${m} more months.`,
-    invalido: 'This link is not valid or your details have already been deleted. If you have any questions, write to us at hola@santacroc.com.',
-    error: 'It could not be done. Please try again or write to us at hola@santacroc.com.',
+    invalido: 'This link is not valid or your details have already been deleted. If you have any questions, write to us at rgpd@santacroc.com.',
+    error: 'It could not be done. Please try again or write to us at rgpd@santacroc.com.',
   },
 }
 
@@ -231,8 +231,8 @@ export const TEXTOS_BAJA = {
     boton: "Sí, dona'm de baixa",
     enviando: 'Un moment…',
     hecho: "Fet. No et tornarem a escriure.",
-    invalido: "Aquest enllaç no és vàlid o ha caducat. Si vols deixar de rebre emails, escriu-nos a hola@santacroc.com.",
-    error: "No s'ha pogut fer la baixa. Torna-ho a provar o escriu-nos a hola@santacroc.com.",
+    invalido: "Aquest enllaç no és vàlid o ha caducat. Si vols deixar de rebre emails, escriu-nos a rgpd@santacroc.com.",
+    error: "No s'ha pogut fer la baixa. Torna-ho a provar o escriu-nos a rgpd@santacroc.com.",
   },
   es: {
     titulo: '¿Quieres dejar de recibir nuestros emails?',
@@ -240,8 +240,8 @@ export const TEXTOS_BAJA = {
     boton: 'Sí, darme de baja',
     enviando: 'Un momento…',
     hecho: 'Hecho. No te volveremos a escribir.',
-    invalido: 'Este enlace no es válido o ha caducado. Si quieres dejar de recibir emails, escríbenos a hola@santacroc.com.',
-    error: 'No se ha podido hacer la baja. Vuelve a intentarlo o escríbenos a hola@santacroc.com.',
+    invalido: 'Este enlace no es válido o ha caducado. Si quieres dejar de recibir emails, escríbenos a rgpd@santacroc.com.',
+    error: 'No se ha podido hacer la baja. Vuelve a intentarlo o escríbenos a rgpd@santacroc.com.',
   },
   en: {
     titulo: 'Do you want to stop receiving our emails?',
@@ -249,7 +249,7 @@ export const TEXTOS_BAJA = {
     boton: 'Yes, unsubscribe me',
     enviando: 'One moment…',
     hecho: "Done. We won't email you again.",
-    invalido: 'This link is not valid or has expired. If you want to stop receiving emails, write to us at hola@santacroc.com.',
-    error: 'The unsubscribe could not be completed. Please try again or write to us at hola@santacroc.com.',
+    invalido: 'This link is not valid or has expired. If you want to stop receiving emails, write to us at rgpd@santacroc.com.',
+    error: 'The unsubscribe could not be completed. Please try again or write to us at rgpd@santacroc.com.',
   },
 }

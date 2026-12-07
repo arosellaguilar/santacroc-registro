@@ -12,9 +12,9 @@ export const POLITICA = {
     titulo: 'Política de privadesa',
     resumenTitulo: 'La teva privadesa a SåntåCroc',
     resumen: [
-      ['Qui tracta les teves dades.', 'La Singular Gourmet, S.L.U. (marca SåntåCroc), NIF B56736515, carrer La Fita, 7, 08800 Vilanova i la Geltrú. Escriu-nos a hola@santacroc.com.'],
+      ['Qui tracta les teves dades.', 'La Singular Gourmet, S.L.U. (marca SåntåCroc), NIF B56736515, carrer La Fita, 7, 08800 Vilanova i la Geltrú. Escriu-nos a rgpd@santacroc.com.'],
       ['Quines dades demanem i per a què.', "Les dades de contacte que ens dónes (nom, empresa, correu electrònic, telèfon, adreça i el teu missatge) per atendre la teva sol·licitud i, si ets client, per gestionar comandes, lliuraments, facturació i l'accés al portal de clients. Només t'enviem informació comercial si marques la casella corresponent."],
-      ["El teu dret d'oposició.", "Pots deixar de rebre comunicacions comercials en qualsevol moment, i ens ho pots demanar sense donar cap motiu. Prem l'enllaç de baixa de qualsevol correu nostre o escriu-nos a hola@santacroc.com."],
+      ["El teu dret d'oposició.", "Pots deixar de rebre comunicacions comercials en qualsevol moment, i ens ho pots demanar sense donar cap motiu. Prem l'enllaç de baixa de qualsevol correu nostre o escriu-nos a rgpd@santacroc.com."],
       ['Els teus drets.', "Accedir a les teves dades, rectificar-les, suprimir-les, limitar-ne el tractament o demanar-ne la portabilitat. Si creus que no les tractem bé, pots reclamar davant l'Agència Espanyola de Protecció de Dades (aepd.es)."],
       ['Galetes.', "Aquesta pàgina no fa servir galetes d'analítica ni de publicitat."],
     ],
@@ -27,7 +27,7 @@ export const POLITICA = {
           ['Per a què.', "(1) Atendre la teva sol·licitud d'informació i contactar-te per respondre-la; si ets a la nostra zona de repartiment proper, valorar donar-te accés a la botiga en línia. (2) Enviar-te informació comercial sobre els nostres productes per mitjans electrònics, només si marques la casella, que és opcional. (3) Enviar-te mostres de producte quan ho acordem."],
           ['Per què podem tractar-les.', "Per atendre la teva sol·licitud: si ets particular, les mesures precontractuals a petició teva (art. 6.1.b RGPD); si ets persona de contacte d'una empresa, l'interès legítim a atendre consultes i mantenir relacions comercials amb empreses interessades (art. 6.1.f RGPD i art. 19 LOPDGDD). Per a la informació comercial: el teu consentiment (art. 6.1.a RGPD i art. 21 LSSI), que és voluntari, independent de la teva sol·licitud i que pots retirar en qualsevol moment. Atendre la teva sol·licitud no depèn que acceptis les comunicacions comercials."],
           ['Quant de temps.', "Conservem les teves dades mentre hi hagi una relació amb nosaltres i mentre siguin útils per atendre la teva sol·licitud. Revisem periòdicament els contactes. Si passa un temps sense activitat, t'avisem per correu electrònic abans d'eliminar-les i ens pots dir que les conservem. Si et dónes de baixa, deixem d'escriure't i, per respectar la teva decisió, guardem una empremta xifrada del teu correu que no permet conèixer-lo, durant el temps necessari per acreditar que vam atendre la teva petició."],
-          ['Com oposar-te o donar-te de baixa.', "Amb l'enllaç «Donar-me de baixa» de qualsevol correu, o escrivint a hola@santacroc.com. Atenem la teva petició com a màxim en un mes."],
+          ['Com oposar-te o donar-te de baixa.', "Amb l'enllaç «Donar-me de baixa» de qualsevol correu, o escrivint a rgpd@santacroc.com. Atenem la teva petició com a màxim en un mes."],
         ],
       },
       {
@@ -64,13 +64,13 @@ export const POLITICA = {
     ],
     oposicion: {
       titulo: "Dret d'oposició",
-      texto: "Tens dret a oposar-te en qualsevol moment al tractament de les teves dades basat en el nostre interès legítim, per motius relacionats amb la teva situació particular (art. 21.1 RGPD). Deixarem de tractar-les, tret que acreditem motius legítims imperiosos que prevalguin sobre els teus interessos, drets i llibertats, o que el tractament sigui necessari per formular, exercir o defensar reclamacions. Si el tractament té per finalitat el màrqueting directe, t'hi pots oposar en qualsevol moment i deixarem de tractar les teves dades amb aquesta finalitat. Per exercir aquest dret, escriu a hola@santacroc.com indicant que vols exercir el dret d'oposició.",
+      texto: "Tens dret a oposar-te en qualsevol moment al tractament de les teves dades basat en el nostre interès legítim, per motius relacionats amb la teva situació particular (art. 21.1 RGPD). Deixarem de tractar-les, tret que acreditem motius legítims imperiosos que prevalguin sobre els teus interessos, drets i llibertats, o que el tractament sigui necessari per formular, exercir o defensar reclamacions. Si el tractament té per finalitat el màrqueting directe, t'hi pots oposar en qualsevol moment i deixarem de tractar les teves dades amb aquesta finalitat. Per exercir aquest dret, escriu a rgpd@santacroc.com indicant que vols exercir el dret d'oposició.",
     },
     comunTitulo: 'Per a tots els apartats',
     comun: [
       ['Qui més tracta les teves dades.', "Per prestar els nostres serveis fem servir proveïdors que tracten dades per compte nostre: Supabase (base de dades, amb infraestructura a la Unió Europea), Vercel (allotjament de l'aplicació web), Resend (enviament de correus) i Google Workspace (correu corporatiu). Si ets client, també Holded (facturació i comptabilitat) i la nostra assessoria, i les administracions públiques quan la llei ens hi obligui. No cedim les teves dades a altres tercers, tret d'obligació legal."],
-      ['Transferències fora de la Unió Europea.', "Alguns d'aquests proveïdors poden tractar dades als Estats Units o a altres països. Ho fan amb les garanties del capítol V del RGPD: la decisió d'adequació del Marc de Privadesa de Dades UE-EUA, quan el proveïdor estigui certificat, o les clàusules contractuals tipus de la Comissió Europea. Pots demanar-nos informació sobre aquestes garanties i una còpia escrivint a hola@santacroc.com."],
-      ['Els teus drets.', "Pots accedir a les teves dades, rectificar-les, suprimir-les, oposar-te al seu tractament, limitar-lo i demanar-ne la portabilitat escrivint a hola@santacroc.com. Et responem com a màxim en un mes. Si creus que no tractem bé les teves dades, pots reclamar davant l'Agència Espanyola de Protecció de Dades (aepd.es)."],
+      ['Transferències fora de la Unió Europea.', "Alguns d'aquests proveïdors poden tractar dades als Estats Units o a altres països. Ho fan amb les garanties del capítol V del RGPD: la decisió d'adequació del Marc de Privadesa de Dades UE-EUA, quan el proveïdor estigui certificat, o les clàusules contractuals tipus de la Comissió Europea. Pots demanar-nos informació sobre aquestes garanties i una còpia escrivint a rgpd@santacroc.com."],
+      ['Els teus drets.', "Pots accedir a les teves dades, rectificar-les, suprimir-les, oposar-te al seu tractament, limitar-lo i demanar-ne la portabilitat escrivint a rgpd@santacroc.com. Et responem com a màxim en un mes. Si creus que no tractem bé les teves dades, pots reclamar davant l'Agència Espanyola de Protecció de Dades (aepd.es)."],
     ],
   },
 
@@ -78,9 +78,9 @@ export const POLITICA = {
     titulo: 'Política de privacidad',
     resumenTitulo: 'Tu privacidad en SåntåCroc',
     resumen: [
-      ['Quién trata tus datos.', 'La Singular Gourmet, S.L.U. (marca SåntåCroc), NIF B56736515, Calle La Fita, 7, 08800 Vilanova i la Geltrú. Escríbenos a hola@santacroc.com.'],
+      ['Quién trata tus datos.', 'La Singular Gourmet, S.L.U. (marca SåntåCroc), NIF B56736515, Calle La Fita, 7, 08800 Vilanova i la Geltrú. Escríbenos a rgpd@santacroc.com.'],
       ['Qué datos pedimos y para qué.', 'Los datos de contacto que nos das (nombre, empresa, email, teléfono, dirección y tu mensaje) para atender tu solicitud y, si eres cliente, para gestionar pedidos, entregas, facturación y el acceso al portal de clientes. Solo te enviamos información comercial si marcas la casilla correspondiente.'],
-      ['Tu derecho a oponerte.', 'Puedes dejar de recibir comunicaciones comerciales en cualquier momento, y nos lo puedes pedir sin dar motivo. Pulsa el enlace de baja de cualquier email nuestro o escríbenos a hola@santacroc.com.'],
+      ['Tu derecho a oponerte.', 'Puedes dejar de recibir comunicaciones comerciales en cualquier momento, y nos lo puedes pedir sin dar motivo. Pulsa el enlace de baja de cualquier email nuestro o escríbenos a rgpd@santacroc.com.'],
       ['Tus derechos.', 'Acceder a tus datos, rectificarlos, suprimirlos, limitar el tratamiento o pedir su portabilidad. Si crees que no los tratamos bien, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).'],
       ['Cookies.', 'Esta página no usa cookies de analítica ni de publicidad.'],
     ],
@@ -93,7 +93,7 @@ export const POLITICA = {
           ['Para qué.', '(1) Atender tu solicitud de información y contactarte para responderla; si estás en nuestra zona de reparto cercano, valorar darte acceso a la tienda online. (2) Enviarte información comercial sobre nuestros productos por medios electrónicos, solo si marcas la casilla, que es opcional. (3) Enviarte muestras de producto cuando lo acordemos.'],
           ['Por qué podemos tratarlos.', 'Para atender tu solicitud: si eres particular, tus medidas precontractuales a petición tuya (art. 6.1.b RGPD); si eres persona de contacto de una empresa, el interés legítimo en atender consultas y mantener relaciones comerciales con empresas interesadas (art. 6.1.f RGPD y art. 19 LOPDGDD). Para la información comercial: tu consentimiento (art. 6.1.a RGPD y art. 21 LSSI), que es voluntario, independiente de tu solicitud y que puedes retirar en cualquier momento. Atender tu solicitud no depende de que aceptes las comunicaciones comerciales.'],
           ['Cuánto tiempo.', 'Conservamos tus datos mientras haya una relación con nosotros y mientras sean útiles para atender tu solicitud. Revisamos periódicamente los contactos. Si pasa un tiempo sin actividad, te avisamos por email antes de eliminarlos y puedes decirnos que los conservemos. Si te das de baja, dejamos de escribirte y, para respetar tu decisión, guardamos una huella cifrada de tu email que no permite conocerlo, durante el tiempo necesario para acreditar que atendimos tu petición.'],
-          ['Cómo oponerte o darte de baja.', 'Con el enlace «Darme de baja» de cualquier email, o escribiendo a hola@santacroc.com. Atendemos tu petición como máximo en un mes.'],
+          ['Cómo oponerte o darte de baja.', 'Con el enlace «Darme de baja» de cualquier email, o escribiendo a rgpd@santacroc.com. Atendemos tu petición como máximo en un mes.'],
         ],
       },
       {
@@ -130,13 +130,13 @@ export const POLITICA = {
     ],
     oposicion: {
       titulo: "Derecho de oposición",
-      texto: "Tienes derecho a oponerte en cualquier momento al tratamiento de tus datos basado en nuestro interés legítimo, por motivos relacionados con tu situación particular (art. 21.1 RGPD). Dejaremos de tratarlos, salvo que acreditemos motivos legítimos imperiosos que prevalezcan sobre tus intereses, derechos y libertades, o que el tratamiento sea necesario para formular, ejercer o defender reclamaciones. Si el tratamiento tiene por finalidad el marketing directo, puedes oponerte en cualquier momento y dejaremos de tratar tus datos con esa finalidad. Para ejercer este derecho, escribe a hola@santacroc.com indicando que quieres ejercer el derecho de oposición.",
+      texto: "Tienes derecho a oponerte en cualquier momento al tratamiento de tus datos basado en nuestro interés legítimo, por motivos relacionados con tu situación particular (art. 21.1 RGPD). Dejaremos de tratarlos, salvo que acreditemos motivos legítimos imperiosos que prevalezcan sobre tus intereses, derechos y libertades, o que el tratamiento sea necesario para formular, ejercer o defender reclamaciones. Si el tratamiento tiene por finalidad el marketing directo, puedes oponerte en cualquier momento y dejaremos de tratar tus datos con esa finalidad. Para ejercer este derecho, escribe a rgpd@santacroc.com indicando que quieres ejercer el derecho de oposición.",
     },
     comunTitulo: 'Para todos los apartados',
     comun: [
       ['Quién más trata tus datos.', 'Para prestar nuestros servicios usamos proveedores que tratan datos por cuenta nuestra: Supabase (base de datos, con infraestructura en la Unión Europea), Vercel (alojamiento de la aplicación web), Resend (envío de correos) y Google Workspace (correo corporativo). Si eres cliente, también Holded (facturación y contabilidad) y nuestra asesoría, y las administraciones públicas cuando la ley nos obligue. No cedemos tus datos a otros terceros, salvo obligación legal.'],
-      ['Transferencias fuera de la Unión Europea.', 'Algunos de estos proveedores pueden tratar datos en Estados Unidos u otros países. Lo hacen con las garantías del capítulo V del RGPD: la decisión de adecuación del Marco de Privacidad de Datos UE-EE. UU., cuando el proveedor esté certificado, o las cláusulas contractuales tipo de la Comisión Europea. Puedes pedirnos información sobre estas garantías y una copia escribiendo a hola@santacroc.com.'],
-      ['Tus derechos.', 'Puedes acceder a tus datos, rectificarlos, suprimirlos, oponerte a su tratamiento, limitarlo y pedir su portabilidad escribiendo a hola@santacroc.com. Te contestamos como máximo en un mes. Si crees que no tratamos bien tus datos, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).'],
+      ['Transferencias fuera de la Unión Europea.', 'Algunos de estos proveedores pueden tratar datos en Estados Unidos u otros países. Lo hacen con las garantías del capítulo V del RGPD: la decisión de adecuación del Marco de Privacidad de Datos UE-EE. UU., cuando el proveedor esté certificado, o las cláusulas contractuales tipo de la Comisión Europea. Puedes pedirnos información sobre estas garantías y una copia escribiendo a rgpd@santacroc.com.'],
+      ['Tus derechos.', 'Puedes acceder a tus datos, rectificarlos, suprimirlos, oponerte a su tratamiento, limitarlo y pedir su portabilidad escribiendo a rgpd@santacroc.com. Te contestamos como máximo en un mes. Si crees que no tratamos bien tus datos, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).'],
     ],
   },
 
@@ -144,9 +144,9 @@ export const POLITICA = {
     titulo: 'Privacy policy',
     resumenTitulo: 'Your privacy at SåntåCroc',
     resumen: [
-      ['Who processes your data.', 'La Singular Gourmet, S.L.U. (SåntåCroc brand), tax ID B56736515, Calle La Fita, 7, 08800 Vilanova i la Geltrú, Spain. Write to us at hola@santacroc.com.'],
+      ['Who processes your data.', 'La Singular Gourmet, S.L.U. (SåntåCroc brand), tax ID B56736515, Calle La Fita, 7, 08800 Vilanova i la Geltrú, Spain. Write to us at rgpd@santacroc.com.'],
       ['What data we ask for and why.', 'The contact details you give us (name, company, email, phone, address and your message) to deal with your request and, if you are a customer, to manage orders, deliveries, invoicing and access to the customer portal. We only send you commercial information if you tick the corresponding box.'],
-      ['Your right to object.', 'You can stop receiving commercial communications at any time, and you can ask us without giving a reason. Click the unsubscribe link in any of our emails or write to hola@santacroc.com.'],
+      ['Your right to object.', 'You can stop receiving commercial communications at any time, and you can ask us without giving a reason. Click the unsubscribe link in any of our emails or write to rgpd@santacroc.com.'],
       ['Your rights.', 'You can access your data, correct it, delete it, restrict its processing or request its portability. If you think we are not handling your data properly, you can lodge a complaint with the Spanish Data Protection Agency (aepd.es).'],
       ['Cookies.', 'This page does not use analytics or advertising cookies.'],
     ],
@@ -159,7 +159,7 @@ export const POLITICA = {
           ['Why.', '(1) To deal with your request for information and contact you to answer it; if you are in our nearby delivery area, to consider giving you access to the online shop. (2) To send you commercial information about our products by electronic means, only if you tick the box, which is optional. (3) To send you product samples when we agree to do so.'],
           ['Why we can process it.', 'To deal with your request: if you are an individual, pre-contractual measures at your request (art. 6.1.b GDPR); if you are a contact person at a company, the legitimate interest in answering enquiries and maintaining commercial relationships with interested companies (art. 6.1.f GDPR and art. 19 of the Spanish LOPDGDD). For commercial information: your consent (art. 6.1.a GDPR and art. 21 of the Spanish LSSI), which is voluntary, independent of your request and which you can withdraw at any time. Dealing with your request does not depend on you accepting commercial communications.'],
           ['How long.', 'We keep your data while there is a relationship with us and while it is useful for dealing with your request. We review contacts periodically. If a period passes without activity, we email you before deleting them and you can tell us to keep them. If you unsubscribe, we stop writing to you and, to respect your decision, we keep an encrypted fingerprint of your email that does not allow it to be read, for as long as necessary to show that we handled your request.'],
-          ['How to object or unsubscribe.', 'With the "Unsubscribe" link in any email, or by writing to hola@santacroc.com. We handle your request within one month at most.'],
+          ['How to object or unsubscribe.', 'With the "Unsubscribe" link in any email, or by writing to rgpd@santacroc.com. We handle your request within one month at most.'],
         ],
       },
       {
@@ -196,13 +196,13 @@ export const POLITICA = {
     ],
     oposicion: {
       titulo: "Right to object",
-      texto: "You have the right to object at any time to the processing of your data based on our legitimate interest, on grounds relating to your particular situation (Art. 21(1) GDPR). We will stop processing it unless we demonstrate compelling legitimate grounds that override your interests, rights and freedoms, or the processing is needed to establish, exercise or defend legal claims. Where the processing is for direct marketing, you may object at any time and we will stop processing your data for that purpose. To exercise this right, write to hola@santacroc.com stating that you wish to object.",
+      texto: "You have the right to object at any time to the processing of your data based on our legitimate interest, on grounds relating to your particular situation (Art. 21(1) GDPR). We will stop processing it unless we demonstrate compelling legitimate grounds that override your interests, rights and freedoms, or the processing is needed to establish, exercise or defend legal claims. Where the processing is for direct marketing, you may object at any time and we will stop processing your data for that purpose. To exercise this right, write to rgpd@santacroc.com stating that you wish to object.",
     },
     comunTitulo: 'For all sections',
     comun: [
       ['Who else processes your data.', 'To provide our services we use providers that process data on our behalf: Supabase (database, with infrastructure in the European Union), Vercel (hosting of the web application), Resend (email sending) and Google Workspace (corporate email). If you are a customer, also Holded (invoicing and accounting) and our tax adviser, and public authorities when the law requires it. We do not share your data with other third parties, except where legally required.'],
-      ['Transfers outside the European Union.', 'Some of these providers may process data in the United States or other countries. They do so with the safeguards of Chapter V of the GDPR: the adequacy decision for the EU-US Data Privacy Framework, where the provider is certified, or the standard contractual clauses of the European Commission. You can ask us for information about these safeguards and a copy by writing to hola@santacroc.com.'],
-      ['Your rights.', 'You can access your data, correct it, delete it, object to its processing, restrict it and request its portability by writing to hola@santacroc.com. We reply within one month at most. If you think we are not handling your data properly, you can lodge a complaint with the Spanish Data Protection Agency (aepd.es).'],
+      ['Transfers outside the European Union.', 'Some of these providers may process data in the United States or other countries. They do so with the safeguards of Chapter V of the GDPR: the adequacy decision for the EU-US Data Privacy Framework, where the provider is certified, or the standard contractual clauses of the European Commission. You can ask us for information about these safeguards and a copy by writing to rgpd@santacroc.com.'],
+      ['Your rights.', 'You can access your data, correct it, delete it, object to its processing, restrict it and request its portability by writing to rgpd@santacroc.com. We reply within one month at most. If you think we are not handling your data properly, you can lodge a complaint with the Spanish Data Protection Agency (aepd.es).'],
     ],
   },
 }
