@@ -2,7 +2,7 @@
 // Aparte de textos.js para no mezclar el texto legal del registro de ferias con el de clientes.
 
 // Texto legal propio del formulario de alta (capa 1, art. 13 RGPD). Cambiarla cuando cambie el texto.
-export const VERSION_LEGAL_ALTA = 'alta-v1-2026-11'
+export const VERSION_LEGAL_ALTA = 'alta-v2-2026-12'
 
 export const TEXTOS_ALTA = {
   es: {
@@ -66,7 +66,7 @@ export const TEXTOS_ALTA = {
       ['Finalidad:', 'tramitar tu alta como cliente, valorar las condiciones comerciales y de pago, facturar y cobrar, y cumplir las obligaciones fiscales y contables.'],
       ['Base jurídica:', 'aplicación de medidas precontractuales a petición tuya (art. 6.1.b RGPD), interés legítimo en la relación con la persona de contacto de una empresa (art. 6.1.f) y obligación legal (art. 6.1.c).'],
       ['Destinatarios:', 'nuestra gestoría y Holded (facturación y contabilidad) y los proveedores que nos prestan los servicios de correo y alojamiento, como encargados del tratamiento. Algunos tratan datos fuera del Espacio Económico Europeo con las garantías que exige el RGPD.'],
-      ['Cómo llegan tus datos:', 'se envían por correo electrónico a nuestro departamento de administración; no se guardan en el ERP hasta que se da de alta al cliente. El servicio de correo conserva una copia técnica durante 30 días.'],
+      ['Cómo llegan tus datos:', 'se envían por correo electrónico a nuestra gestoría, que los tramita por encargo nuestro; no se guardan en el ERP hasta que se da de alta al cliente. El servicio de correo conserva una copia técnica durante 30 días.'],
       ['Conservación:', 'mientras dure la relación comercial y, después, durante los plazos legales (6 años desde el último asiento contable). Si el alta no llega a completarse, se suprimen en un máximo de 3 meses.'],
       ['Derechos:', 'acceso, rectificación, supresión, oposición, limitación y portabilidad, escribiendo a rgpd@santacroc.com, y reclamación ante la Agencia Española de Protección de Datos (aepd.es).'],
       ['Obligatoriedad:', 'los campos marcados con * son necesarios para el alta; sin ellos no podemos tramitarla.'],
@@ -153,7 +153,7 @@ export const TEXTOS_ALTA = {
       ['Finalitat:', "tramitar la vostra alta com a client, valorar les condicions comercials i de pagament, facturar i cobrar, i complir les obligacions fiscals i comptables."],
       ['Base jurídica:', "aplicació de mesures precontractuals a petició vostra (art. 6.1.b RGPD), interès legítim en la relació amb la persona de contacte d'una empresa (art. 6.1.f) i obligació legal (art. 6.1.c)."],
       ['Destinataris:', "la nostra gestoria i Holded (facturació i comptabilitat) i els proveïdors que ens presten els serveis de correu i allotjament, com a encarregats del tractament. Alguns tracten dades fora de l'Espai Econòmic Europeu amb les garanties que exigeix el RGPD."],
-      ['Com arriben les vostres dades:', "s'envien per correu electrònic al nostre departament d'administració; no es guarden a l'ERP fins que es dona d'alta el client. El servei de correu en conserva una còpia tècnica durant 30 dies."],
+      ['Com arriben les vostres dades:', "s'envien per correu electrònic a la nostra gestoria, que els tramita per encàrrec nostre; no es guarden a l'ERP fins que es dona d'alta el client. El servei de correu en conserva una còpia tècnica durant 30 dies."],
       ['Conservació:', "mentre duri la relació comercial i, després, durant els terminis legals (6 anys des de l'últim assentament comptable). Si l'alta no arriba a completar-se, se suprimeixen en un màxim de 3 mesos."],
       ['Drets:', "accés, rectificació, supressió, oposició, limitació i portabilitat, escrivint a rgpd@santacroc.com, i reclamació davant l'Agència Espanyola de Protecció de Dades (aepd.es)."],
       ['Obligatorietat:', "els camps marcats amb * són necessaris per a l'alta; sense ells no la podem tramitar."],
@@ -240,7 +240,7 @@ export const TEXTOS_ALTA = {
       ['Purpose:', 'to process your registration as a customer, assess the commercial and payment terms, invoice and collect payment, and meet our tax and accounting obligations.'],
       ['Legal basis:', 'pre-contractual measures at your request (art. 6.1.b GDPR), legitimate interest in dealing with a company’s contact person (art. 6.1.f) and legal obligation (art. 6.1.c).'],
       ['Recipients:', 'our accountancy firm and Holded (invoicing and accounting) and the providers of our e-mail and hosting services, acting as processors. Some process data outside the European Economic Area with the safeguards required by the GDPR.'],
-      ['How your data reach us:', 'they are sent by e-mail to our administration department; they are not stored in our ERP until the customer is registered. The e-mail service keeps a technical copy for 30 days.'],
+      ['How your data reach us:', 'they are sent by e-mail to our accountancy firm, which processes them on our behalf; they are not stored in our ERP until the customer is registered. The e-mail service keeps a technical copy for 30 days.'],
       ['Retention:', 'for as long as the business relationship lasts and afterwards for the legal periods (6 years from the last accounting entry). If the registration is not completed, they are deleted within 3 months at most.'],
       ['Rights:', 'access, rectification, erasure, objection, restriction and portability, by writing to rgpd@santacroc.com, and the right to complain to the Spanish Data Protection Agency (aepd.es).'],
       ['Mandatory fields:', 'fields marked * are necessary for the registration; without them we cannot process it.'],
