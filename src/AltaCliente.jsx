@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { IDIOMAS, detectarIdioma } from './textos'
 import { TEXTOS_ALTA } from './textosAlta'
+import { CONDICIONES } from './textosCondiciones'
 import ContenidoPolitica from './ContenidoPolitica'
 
 // Formulario de alta de cliente (registro.santacroc.com/alta/<token>).
@@ -528,6 +529,8 @@ export default function AltaCliente({ token }) {
           La Singular Gourmet, S.L.U.
           {' · '}
           <a href={`/aviso-legal?l=${idioma}`} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">{t.enlaceAviso}</a>
+          {' · '}
+          <a href={`/condiciones?l=${idioma}`} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">{CONDICIONES[idioma].enlace}</a>
           {' · '}
           <a href={`/privacidad?l=${idioma}`} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">{t.enlacePolitica}</a>
         </p>
