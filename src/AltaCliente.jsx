@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { IDIOMAS, detectarIdioma } from './textos'
 import { TEXTOS_ALTA } from './textosAlta'
-import { CONDICIONES } from './textosCondiciones'
+import { CONDICIONES, VERSION_CONDICIONES } from './textosCondiciones'
 import ContenidoPolitica from './ContenidoPolitica'
 
 // Formulario de alta de cliente (registro.santacroc.com/alta/<token>).
@@ -137,6 +137,7 @@ export default function AltaCliente({ token }) {
         observaciones: '',
         acepta_info: false,
         declara: false,
+        acepta_condiciones: false,
         web: '',
       })
       setEstado('listo')
@@ -194,7 +195,7 @@ export default function AltaCliente({ token }) {
       const res = await llamar({
         accion: 'enviar',
         token,
-        datos: { ...resto, email_facturacion: igual ? form.email_contacto : form.email_facturacion },
+        datos: { ...resto, email_facturacion: igual ? form.email_contacto : form.email_facturacion, condiciones_version: VERSION_CONDICIONES },
         mandato,
       })
       if (res?.ok) { setEstado('enviado'); window.scrollTo(0, 0); return }
@@ -496,11 +497,20 @@ export default function AltaCliente({ token }) {
                     className="mt-1 h-5 w-5 shrink-0 accent-[#D94F2B]" />
                   <span className="text-sm leading-snug">{t.declaro}</span>
                 </label>
+                <label className="flex items-start gap-3">
+                  <input type="checkbox" required checked={form.acepta_condiciones} onChange={e => cambiar('acepta_condiciones', e.target.checked)}
+                    className="mt-1 h-5 w-5 shrink-0 accent-[#D94F2B]" />
+                  <span className="text-sm leading-snug">
+                    {t.condicionesAcepto}{' '}
+                    <a href={`/condiciones?l=${idioma}`} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">{t.condicionesEnlace}</a> *
+                  </span>
+                </label>
+                {!form.acepta_condiciones && <p className="text-xs opacity-70">{t.condicionesAviso}</p>}
               </Seccion>
 
               {errorGeneral && <p role="alert" className="text-sm font-semibold" style={{ color: BRASA }}>{errorGeneral}</p>}
 
-              <button type="submit" disabled={enviando}
+              <button type="submit" disabled={enviando || !form.acepta_condiciones}
                 className="w-full h-14 text-sm uppercase tracking-[0.22em] font-semibold disabled:opacity-60"
                 style={{ background: BRASA, color: LLUM }}>
                 {enviando ? t.enviando : t.enviar}

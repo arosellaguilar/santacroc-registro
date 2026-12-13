@@ -8,6 +8,9 @@
 // Estructura por idioma: título, introducción y secciones. Cada sección tiene título y elementos:
 // { e: etiqueta en negrita, t: texto } o { l: [lista de puntos] }.
 
+// Se guarda con la aceptación del cliente en el formulario de alta. Cada vez que cambie el texto, cambiar esta versión.
+export const VERSION_CONDICIONES = 'cond-v1-2026-12'
+
 export const CONDICIONES = {
   es: {
     titulo: 'Condiciones de venta y reclamaciones',
