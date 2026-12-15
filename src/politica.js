@@ -16,6 +16,7 @@ export const POLITICA = {
       ['Quines dades demanem i per a què.', "Les dades de contacte que ens dónes (nom, empresa, correu electrònic, telèfon, adreça i el teu missatge) per atendre la teva sol·licitud i, si ets client, per gestionar comandes, lliuraments, facturació i l'accés al portal de clients. Només t'enviem informació comercial si marques la casella corresponent."],
       ["El teu dret d'oposició.", "Pots deixar de rebre comunicacions comercials en qualsevol moment, i ens ho pots demanar sense donar cap motiu. Prem l'enllaç de baixa de qualsevol correu nostre o escriu-nos a rgpd@santacroc.com."],
       ['Els teus drets.', "Accedir a les teves dades, rectificar-les, suprimir-les, limitar-ne el tractament o demanar-ne la portabilitat. Si creus que no les tractem bé, pots reclamar davant l'Agència Espanyola de Protecció de Dades (aepd.es)."],
+      ['Reclamacions i frau.', "Si en una reclamació s'acredita un frau, guardem la teva identificació i el motiu fins a 3 anys. Ho decideix una persona. Tens més detall a l'apartat 2."],
       ['Galetes.', "Aquesta pàgina no fa servir galetes d'analítica ni de publicitat."],
     ],
     verDetalle: 'Veure el detall complet',
@@ -38,6 +39,7 @@ export const POLITICA = {
           ['Per què podem tractar-les.', "Per a la relació comercial, si ets particular o autònom, l'execució del contracte (art. 6.1.b RGPD); si ets persona de contacte d'una empresa, l'interès legítim en la relació amb els nostres clients (art. 6.1.f RGPD i art. 19 LOPDGDD). Per a fiscalitat i comptabilitat, una obligació legal (art. 6.1.c RGPD)."],
           ['Comunicacions comercials.', "No t'enviem informació comercial per correu electrònic tret que ho hagis consentit. Pots oposar-t'hi en qualsevol moment (vegeu «El teu dret d'oposició»)."],
           ['Quant de temps.', "Mentre duri la relació amb nosaltres. Després, només el temps que exigeixin les normes fiscals i comptables per a les factures i la comptabilitat; passat aquest temps, les eliminem o les anonimitzem."],
+          ['Reclamacions i frau.', "Si en una reclamació s'acredita un frau (per exemple, fotos alterades o reutilitzades), guardem només les dades mínimes del cas: la teva identificació i el motiu, durant un màxim de 3 anys, encara que hagi acabat la relació amb nosaltres. Ho fem per protegir-nos de reclamacions fraudulentes i poder decidir sobre vendes futures; la base és el nostre interès legítim (art. 6.1.f RGPD). Ho decideix sempre una persona de La Singular Gourmet, mai un sistema automàtic, i no ho fem servir per a cap altra finalitat. Pots accedir a aquestes dades i oposar-t'hi escrivint a rgpd@santacroc.com (vegeu «Dret d'oposició»)."],
         ],
       },
       {
@@ -82,6 +84,7 @@ export const POLITICA = {
       ['Qué datos pedimos y para qué.', 'Los datos de contacto que nos das (nombre, empresa, email, teléfono, dirección y tu mensaje) para atender tu solicitud y, si eres cliente, para gestionar pedidos, entregas, facturación y el acceso al portal de clientes. Solo te enviamos información comercial si marcas la casilla correspondiente.'],
       ['Tu derecho a oponerte.', 'Puedes dejar de recibir comunicaciones comerciales en cualquier momento, y nos lo puedes pedir sin dar motivo. Pulsa el enlace de baja de cualquier email nuestro o escríbenos a rgpd@santacroc.com.'],
       ['Tus derechos.', 'Acceder a tus datos, rectificarlos, suprimirlos, limitar el tratamiento o pedir su portabilidad. Si crees que no los tratamos bien, puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).'],
+      ['Reclamaciones y fraude.', 'Si en una reclamación se acredita un fraude, guardamos tu identificación y el motivo hasta 3 años. Lo decide una persona. Tienes más detalle en el apartado 2.'],
       ['Cookies.', 'Esta página no usa cookies de analítica ni de publicidad.'],
     ],
     verDetalle: 'Ver el detalle completo',
@@ -104,6 +107,7 @@ export const POLITICA = {
           ['Por qué podemos tratarlos.', 'Para la relación comercial, si eres particular o autónomo, la ejecución del contrato (art. 6.1.b RGPD); si eres persona de contacto de una empresa, el interés legítimo en la relación con nuestros clientes (art. 6.1.f RGPD y art. 19 LOPDGDD). Para fiscalidad y contabilidad, una obligación legal (art. 6.1.c RGPD).'],
           ['Comunicaciones comerciales.', 'No te enviamos información comercial por email salvo que lo hayas consentido. Puedes oponerte en cualquier momento (ver «Tu derecho a oponerte»).'],
           ['Cuánto tiempo.', 'Mientras dure la relación con nosotros. Después, solo el tiempo que exijan las normas fiscales y contables para las facturas y la contabilidad; pasado ese tiempo, los eliminamos o los anonimizamos.'],
+          ['Reclamaciones y fraude.', 'Si en una reclamación se acredita un fraude (por ejemplo, fotos alteradas o reutilizadas), guardamos solo los datos mínimos del caso: tu identificación y el motivo, durante un máximo de 3 años, aunque haya terminado la relación con nosotros. Lo hacemos para protegernos de reclamaciones fraudulentas y poder decidir sobre ventas futuras; la base es nuestro interés legítimo (art. 6.1.f RGPD). Lo decide siempre una persona de La Singular Gourmet, nunca un sistema automático, y no lo usamos para ninguna otra finalidad. Puedes acceder a estos datos y oponerte escribiendo a rgpd@santacroc.com (ver «Derecho de oposición»).'],
         ],
       },
       {
@@ -148,6 +152,7 @@ export const POLITICA = {
       ['What data we ask for and why.', 'The contact details you give us (name, company, email, phone, address and your message) to deal with your request and, if you are a customer, to manage orders, deliveries, invoicing and access to the customer portal. We only send you commercial information if you tick the corresponding box.'],
       ['Your right to object.', 'You can stop receiving commercial communications at any time, and you can ask us without giving a reason. Click the unsubscribe link in any of our emails or write to rgpd@santacroc.com.'],
       ['Your rights.', 'You can access your data, correct it, delete it, restrict its processing or request its portability. If you think we are not handling your data properly, you can lodge a complaint with the Spanish Data Protection Agency (aepd.es).'],
+      ['Claims and fraud.', 'If fraud is proven in a claim, we keep your identification and the reason for up to 3 years. A person decides. You will find more detail in section 2.'],
       ['Cookies.', 'This page does not use analytics or advertising cookies.'],
     ],
     verDetalle: 'See the full details',
@@ -170,6 +175,7 @@ export const POLITICA = {
           ['Why we can process it.', 'For the commercial relationship, if you are an individual or self-employed, performance of the contract (art. 6.1.b GDPR); if you are a contact person at a company, the legitimate interest in dealing with our customers (art. 6.1.f GDPR and art. 19 LOPDGDD). For tax and accounting, a legal obligation (art. 6.1.c GDPR).'],
           ['Commercial communications.', 'We do not send you commercial information by email unless you have consented. You can object at any time (see "Your right to object").'],
           ['How long.', 'As long as the relationship with us lasts. Afterwards, only as long as tax and accounting rules require for invoices and accounts; after that, we delete or anonymise them.'],
+          ['Claims and fraud.', 'If fraud is proven in a claim (for example, altered or reused photos), we keep only the minimum data about the case: your identification and the reason, for a maximum of 3 years, even if our relationship has ended. We do this to protect ourselves from fraudulent claims and to be able to decide on future sales; the legal basis is our legitimate interest (art. 6.1.f GDPR). A person at La Singular Gourmet always decides, never an automated system, and we do not use it for any other purpose. You can access this data and object to it by writing to rgpd@santacroc.com (see "Right to object").'],
         ],
       },
       {
